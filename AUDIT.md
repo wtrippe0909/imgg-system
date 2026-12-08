@@ -1,6 +1,6 @@
 # Bandcamp audit
 
-Generated 2026-12-06 from data/projects.json (last Bandcamp sync 2026-11-15).
+Generated 2026-12-08 from data/projects.json (last Bandcamp sync 2026-11-15).
 
 | Project | Score | 🔴 | 🟠 | 🟡 |
 |---|---:|---:|---:|---:|
